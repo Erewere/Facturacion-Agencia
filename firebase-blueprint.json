@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "users": {
+      "title": "Usuarios Registrados",
+      "description": "Perfil de usuario con datos personales y de la agencia (Nombre, Correo, Teléfono, Agencia, Ciudad, Estado)",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "nombre": { "type": "string" },
+        "correo": { "type": "string" },
+        "telefono": { "type": "string" },
+        "nombreAgencia": { "type": "string" },
+        "ciudad": { "type": "string" },
+        "estado": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "user"] },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "nombre", "correo", "nombreAgencia"]
+    }
+  }
+}

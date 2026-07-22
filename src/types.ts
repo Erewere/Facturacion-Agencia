@@ -78,3 +78,16 @@ export interface SavedInvoice {
   data: InvoiceData;
   sourceType: 'file' | 'text' | 'sample';
 }
+
+export interface UserProfile {
+  uid: string;
+  nombre: string;
+  correo: string;
+  telefono: string;
+  nombreAgencia: string;
+  ciudad: string;
+  estado: string;
+  role?: 'admin' | 'user';
+  createdAt?: string;
+}
+
