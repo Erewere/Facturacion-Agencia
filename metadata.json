@@ -1,0 +1,6 @@
+{
+  "name": "Parser de Facturas de Autos",
+  "description": "Motor de procesamiento y extracción de datos CFDI y facturas comerciales de vehículos con salida JSON estandarizada y vista de comprobante para lote de autos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
